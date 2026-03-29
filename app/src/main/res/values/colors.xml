@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Backgrounds -->
+    <color name="bg_dark">#1C1C1E</color>
+    <color name="btn_number">#2C2C2E</color>
+    <color name="btn_utility">#3A3A3C</color>
+    <color name="btn_operator">#FF9F0A</color>
+    <color name="btn_equals">#FF9F0A</color>
+
+    <!-- Ripple / pressed states -->
+    <color name="ripple_number">#48484A</color>
+    <color name="ripple_utility">#636366</color>
+    <color name="ripple_operator">#FFB340</color>
+
+    <!-- Text -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#8E8E93</color>
+    <color name="text_operator">#FFFFFF</color>
+    <color name="accent_red">#FF453A</color>
+
+    <!-- Misc -->
+    <color name="divider">#2C2C2E</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base button style -->
+    <style name="BaseButton" parent="Widget.MaterialComponents.Button">
+        <item name="android:textSize">24sp</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="cornerRadius">50dp</item>
+        <item name="android:stateListAnimator">@null</item>
+        <item name="android:elevation">0dp</item>
+        <item name="android:insetTop">0dp</item>
+        <item name="android:insetBottom">0dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Number buttons: dark gray -->
+    <style name="NumberButton" parent="BaseButton">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="backgroundTint">@color/btn_number</item>
+        <item name="rippleColor">@color/ripple_number</item>
+    </style>
+
+    <!-- Utility buttons: medium gray (C, %, +/−, ⌫) -->
+    <style name="UtilityButton" parent="BaseButton">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="backgroundTint">@color/btn_utility</item>
+        <item name="rippleColor">@color/ripple_utility</item>
+    </style>
+
+    <!-- Operator buttons: orange -->
+    <style name="OperatorButton" parent="BaseButton">
+        <item name="android:textColor">@color/text_operator</item>
+        <item name="backgroundTint">@color/btn_operator</item>
+        <item name="rippleColor">@color/ripple_operator</item>
+    </style>
+
+    <!-- Equals button: same orange as operators -->
+    <style name="EqualsButton" parent="OperatorButton" />
+
+</resources>
